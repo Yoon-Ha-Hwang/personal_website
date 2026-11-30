@@ -77,8 +77,15 @@ body {
 
 #hugeletters {
     font-size: 80px;
-    color: var(--zero);
 
+    /* This part AI-assisted */
+    background-image: var(--zero);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    /* End */
+    
+    /* Editor's note: I was confused and so I spent a while seeing if there is such thing as "text-color" or something */
     /* Chromatic colour scheme */
     --a: #BB00DD;
     --b: #CC11EE;
