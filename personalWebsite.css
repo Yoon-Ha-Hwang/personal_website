@@ -84,11 +84,11 @@ body {
     -webkit-background-clip: text;
     color: transparent;
     /* End */
-    
+
     /* Editor's note: I was confused and so I spent a while seeing if there is such thing as "text-color" or something */
     /* Chromatic colour scheme */
-    --a: #BB00DD;
-    --b: #CC11EE;
+    --a: #AA00CC;
+    --b: #DD22FF;
     --zero: linear-gradient(15deg, var(--a) -50%, var(--b) 0%, var(--a) 50%, var(--b) 100%);
     --one: linear-gradient(15deg, var(--a) -40%, var(--b) 10%, var(--a) 60%, var(--b) 110%);
     --two: linear-gradient(15deg, var(--a) -30%, var(--b) 20%, var(--a) 70%, var(--b) 120%);
