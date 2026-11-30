@@ -6,6 +6,32 @@ function updateTime() {
     let fact = document.querySelector("#factdisplay");
     let bg = document.querySelector("#background");
     let header = document.querySelector("#header");
+    let words = document.querySelector("#hugeletters"); 
+    let pointone = Math.floor(Date.new() / 100) % 10; //I need a separate 10 Frames/s one for words
+
+    if(pointone == 0) {
+        words.style.color = "var(--zero)";
+    } else if(pointone == 1) {
+        words.style.color = "var(--one)";
+    } else if(pointone == 2) {
+        words.style.color = "var(--two)";
+    } else if(pointone == 3) {
+        words.style.color = "var(--three)";
+    } else if(pointone == 4) {
+        words.style.color = "var(--four)";
+    } else if(pointone == 5) { 
+        words.style.color = "var(--five)";
+    } else if(pointone == 6) {
+        words.style.color = "var(--six)";
+    } else if(pointone == 7) {
+        words.style.color = "var(--seven)";
+    } else if(pointone == 8) {
+        words.style.color = "var(--eight)";
+    } else if(pointone == 9) {
+        words.style.color = "var(--nine)";
+    } else { // Just in case; it shouldn't be reachable but there's no downside to adding this
+        words.style.color = "var(--zero)";
+    }
 
     // 0 -> 1 -> 2 ... -> 11 -> 12 -> 11 -> ... 2 -> 1 -> 0 (25 frames in total)
     if(oneframe == 0) {
