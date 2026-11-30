@@ -7,30 +7,30 @@ function updateTime() {
     let bg = document.querySelector("#background");
     let header = document.querySelector("#header");
     let words = document.querySelector("#hugeletters"); 
-    let pointone = Math.floor(Date.new() / 100) % 10; //I need a separate 10 Frames/s one for words
+    let pointone = Math.floor(Date.now() / 100) % 10; //I need a separate 10 Frames/s one for words
 
     if(pointone == 0) {
-        words.style.color = "var(--zero)";
+        words.style.backgroundImage = "var(--zero)";
     } else if(pointone == 1) {
-        words.style.color = "var(--one)";
+        words.style.backgroundImage = "var(--one)";
     } else if(pointone == 2) {
-        words.style.color = "var(--two)";
+        words.style.backgroundImage = "var(--two)";
     } else if(pointone == 3) {
-        words.style.color = "var(--three)";
+        words.style.backgroundImage = "var(--three)";
     } else if(pointone == 4) {
-        words.style.color = "var(--four)";
+        words.style.backgroundImage = "var(--four)";
     } else if(pointone == 5) { 
-        words.style.color = "var(--five)";
+        words.style.backgroundImage = "var(--five)";
     } else if(pointone == 6) {
-        words.style.color = "var(--six)";
+        words.style.backgroundImage = "var(--six)";
     } else if(pointone == 7) {
-        words.style.color = "var(--seven)";
+        words.style.backgroundImage = "var(--seven)";
     } else if(pointone == 8) {
-        words.style.color = "var(--eight)";
+        words.style.backgroundImage = "var(--eight)";
     } else if(pointone == 9) {
-        words.style.color = "var(--nine)";
+        words.style.backgroundImage = "var(--nine)";
     } else { // Just in case; it shouldn't be reachable but there's no downside to adding this
-        words.style.color = "var(--zero)";
+        words.style.backgroundImage = "var(--zero)";
     }
 
     // 0 -> 1 -> 2 ... -> 11 -> 12 -> 11 -> ... 2 -> 1 -> 0 (25 frames in total)
