@@ -77,6 +77,21 @@ body {
 
 #hugeletters {
     font-size: 80px;
+    color: var(--zero);
+
+    /* Chromatic colour scheme */
+    --a: #BB00DD;
+    --b: #CC11EE;
+    --zero: linear-gradient(15deg, var(--a) -50%, var(--b) 0%, var(--a) 50%, var(--b) 100%);
+    --one: linear-gradient(15deg, var(--a) -40%, var(--b) 10%, var(--a) 60%, var(--b) 110%);
+    --two: linear-gradient(15deg, var(--a) -30%, var(--b) 20%, var(--a) 70%, var(--b) 120%);
+    --three: linear-gradient(15deg, var(--a) -20%, var(--b) 30%, var(--a) 80%, var(--b) 130%);
+    --four: linear-gradient(15deg, var(--a) -10%, var(--b) 40%, var(--a) 90%, var(--b) 140%);
+    --five: linear-gradient(15deg, var(--b) -50%, var(--a) 0%, var(--b) 50%, var(--a) 100%);
+    --six: linear-gradient(15deg, var(--b) -40%, var(--a) 10%, var(--b) 60%, var(--a) 110%); 
+    --seven: linear-gradient(15deg, var(--b) -30%, var(--a) 20%, var(--b) 70%, var(--a) 120%);
+    --eight: linear-gradient(15deg, var(--b) -20%, var(--a) 30%, var(--b) 80%, var(--a) 130%);
+    --nine: linear-gradient(15deg, var(--b) -10%, var(--a) 40%, var(--b) 90%, var(--a) 140%);
 }
 
 #factdisplay {
